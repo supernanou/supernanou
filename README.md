@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&pause=1400&color=B07D62&center=true&vCenter=true&width=520&lines=building+little+worlds+%F0%9F%8E%AE;teaching+big+ideas+%F0%9F%8C%B1;making+everyday+life+a+little+cozier+%E2%98%95" alt="typing intro" />
 
-<img src="https://media.giphy.com/media/MeIucAjPKoA120R7sN/giphy.gif" width="110" alt="cute bunny" />
-
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png" width="26" />
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Tulip.png" width="26" />
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Keyboard.png" width="26" />
