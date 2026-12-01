@@ -143,15 +143,6 @@ i build games, teach people how to code and turn random ideas into little intera
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="26" /> a little github magic
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=supernanou&show_icons=true&hide_border=true&bg_color=FFF8F0&title_color=B07D62&text_color=7F5539&icon_color=E5989B" height="160" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=supernanou&layout=compact&hide_border=true&bg_color=FFF8F0&title_color=B07D62&text_color=7F5539" height="160" alt="Top languages" />
-
-</div>
-
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Love%20Letter.png" width="26" /> let's connect
 
 <div align="center">
